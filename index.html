@@ -249,6 +249,7 @@ footer{border-top:1px solid var(--line);padding:72px 0 40px;background:var(--bg2
 .foot-col a{display:block;font-size:14px;color:var(--dim);padding:6px 0;transition:color .2s}
 .foot-col a:hover{color:var(--text)}
 .foot-bot{border-top:1px solid var(--line);padding-top:28px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--faint)}
+.mission-stats{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 
 /* ---------- PREMIUM ANIMATION LAYER ---------- */
 /* cursor spotlight on cards */
@@ -286,7 +287,7 @@ footer{border-top:1px solid var(--line);padding:72px 0 40px;background:var(--bg2
 @media(max-width:1000px){
   h1{font-size:56px}h2{font-size:40px}.cta-panel h2{font-size:42px}
   .hero-grid,.feat,.feat.rev .feat-copy{grid-template-columns:1fr;order:0}
-  .hub{margin-top:30px}.plat-grid,.stats-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{gap:44px}.hub{margin-top:18px;max-width:400px}.plat-grid,.stats-grid{grid-template-columns:1fr 1fr}
   .trust-grid{grid-template-columns:1fr}.foot-grid{grid-template-columns:1fr 1fr}
   .nav-links{display:none}.nav-burger{display:flex}
   .mobile-menu{position:absolute;top:72px;left:32px;right:32px;display:grid;gap:8px;padding:14px;border-radius:20px;background:rgba(14,14,22,.94);border:1px solid var(--line2);box-shadow:0 34px 80px -28px rgba(0,0,0,.82),inset 0 1px 0 rgba(255,255,255,.05);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);opacity:0;visibility:hidden;pointer-events:none;transform:translateY(-8px);transition:opacity .2s ease,transform .2s ease,visibility .2s;max-height:calc(100vh - 96px);overflow:auto}
@@ -301,10 +302,42 @@ footer{border-top:1px solid var(--line);padding:72px 0 40px;background:var(--bg2
   .mobile-menu .mobile-cta .btn{justify-content:center}
 }
 @media(max-width:600px){
-  .wrap{padding:0 20px}h1{font-size:42px}h2{font-size:32px}.sec{padding:80px 0}
-  .hero{padding:140px 0 70px}.plat-grid,.stats-grid,.foot-grid{grid-template-columns:1fr}
-  .nav-cta .btn.ghost{display:none}.mobile-menu{left:20px;right:20px}.mobile-menu .mobile-group,.mobile-menu .mobile-cta{grid-template-columns:1fr}
-  .cta-panel{padding:54px 26px}.cta-panel h2{font-size:32px}
+  .wrap{padding:0 18px}body{letter-spacing:0}.nav-in{height:64px}.brand{font-size:19px}.mark{width:30px;height:30px}
+  h1{font-size:39px;line-height:1.04;letter-spacing:0}h2{font-size:31px;letter-spacing:0}.sec{padding:76px 0}
+  .hero{padding:112px 0 58px;text-align:center}.hero-grid{gap:34px}
+  .pill-tag{max-width:100%;margin-bottom:20px;text-align:left;font-size:12px}
+  .hero p.lede{font-size:16.5px;line-height:1.58;margin:20px auto 26px;max-width:340px}
+  .hero-cta{display:grid;grid-template-columns:1fr;gap:10px}.hero-cta .btn{width:100%;justify-content:center}
+  .hero-note{justify-content:center;align-items:flex-start;max-width:310px;margin:18px auto 0;line-height:1.45}
+  .hub{max-width:292px;margin-top:2px}.hub-core{width:86px;height:86px;border-radius:24px}.hub-core::after{inset:-10px;border-radius:28px}
+  .node{width:46px;height:46px;border-radius:14px}.node svg{width:21px;height:21px}
+  .n1{transform:translate(-50%,-50%) translate(0,-116px)}
+  .n2{transform:translate(-50%,-50%) translate(108px,-42px)}
+  .n3{transform:translate(-50%,-50%) translate(68px,100px)}
+  .n4{transform:translate(-50%,-50%) translate(-68px,100px)}
+  .n5{transform:translate(-50%,-50%) translate(-108px,-42px)}
+  .orbit.o1{animation:orbit1m 7s linear infinite}.orbit.o2{animation:orbit2m 11s linear infinite}
+  @keyframes orbit1m{from{transform:rotate(0deg) translateX(52px)}to{transform:rotate(360deg) translateX(52px)}}
+  @keyframes orbit2m{from{transform:rotate(120deg) translateX(75px)}to{transform:rotate(480deg) translateX(75px)}}
+  .trust{padding:28px 0}.trust-lbl{margin-bottom:16px}.marquee-track{gap:34px}.brand-logo{font-size:15px}.brand-logo .dot{width:18px;height:18px}
+  .sec-head{margin-bottom:36px}.sec-head.center{text-align:left}.sec-head p{font-size:15.5px;line-height:1.58}
+  .plat-grid,.foot-grid{grid-template-columns:1fr}.stats-grid{grid-template-columns:1fr 1fr;gap:18px}
+  .plat-card,.tcard{padding:20px;border-radius:18px}.plat-ic,.tcard .ic{width:40px;height:40px;border-radius:12px;margin-bottom:14px}
+  .feat{gap:28px;padding:32px 0}.feat-copy h3{font-size:29px;letter-spacing:0}.feat-copy p{font-size:15.5px}.feat-list{gap:11px}.feat-list li{font-size:14px}
+  .visual{min-height:340px;border-radius:20px;box-shadow:0 28px 70px -38px rgba(0,0,0,.9)}.v-pad{inset:22px}.phone-mini{width:176px;border-radius:28px}
+  .dash{inset:16px;border-radius:14px}.dash-side{width:40px;padding:12px 0;gap:10px}.dash-side .di{width:21px;height:21px}.dash-main{padding:12px}.dash-kpis{gap:6px}.dk{padding:9px;border-radius:9px}.dk .v{font-size:14px;letter-spacing:0}.dash-chart{height:92px}.dash-rows .r{font-size:8px;gap:8px}
+  .code{inset:16px;border-radius:14px;font-size:10.5px}.code-body{padding:14px 16px;line-height:1.78}.code-top span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .stat{padding:18px 10px;border-radius:18px;background:rgba(255,255,255,.025);border:1px solid var(--line)}.stat .num{font-size:40px;letter-spacing:0}.stat .lbl{font-size:12.5px}
+  .badges{justify-content:flex-start;margin-top:28px}.badge{font-size:11.5px;padding:9px 12px}
+  .mission-stats{grid-template-columns:1fr 1fr;gap:10px}
+  .cta-band{padding:76px 0}.cta-panel{border-radius:22px;padding:44px 20px}.cta-panel h2{font-size:30px;letter-spacing:0}.cta-panel h2 br{display:none}.cta-panel p{font-size:15.5px;line-height:1.58}
+  footer{padding:54px 0 32px}.foot-grid{gap:30px;margin-bottom:36px}.foot-col h5{margin-bottom:10px}.foot-col a{padding:8px 0}.foot-bot{align-items:flex-start;font-size:12.5px}
+  .nav-cta .btn.ghost{display:none}.mobile-menu{top:64px;left:18px;right:18px;padding:12px;border-radius:18px;max-height:calc(100vh - 84px)}.mobile-menu .mobile-group,.mobile-menu .mobile-cta{grid-template-columns:1fr}
+}
+@media(max-width:420px){
+  .nav-cta>.btn.pri{display:none}
+  h1{font-size:36px}.hero p.lede{font-size:16px}.hub{max-width:270px}
+  .visual{min-height:318px}.pm-card .v{font-size:23px;letter-spacing:0}
 }
 </style></head>
 <body>
@@ -601,11 +634,11 @@ footer{border-top:1px solid var(--line);padding:72px 0 40px;background:var(--bg2
         <p>Most credit infrastructure was built for markets where data is plentiful and trust lives in a database. Nigeria is different — trust is earned on the shop floor. Lucid was built from that reality up, so financing reaches the millions of people and businesses traditional systems overlook.</p>
         <a href="#" class="feat-link">About Lucid <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
       </div>
-      <div class="reveal d2" style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
-        <div class="plat-card" style="background:var(--bg)"><div class="num" style="font-size:38px;font-weight:500;letter-spacing:-.03em;background:linear-gradient(160deg,#fff,#9C8FFA);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent">3</div><p style="font-size:13px;color:var(--dim);margin-top:8px">cities — Lagos, Abuja, Port Harcourt</p></div>
-        <div class="plat-card" style="background:var(--bg)"><div class="num" style="font-size:38px;font-weight:500;letter-spacing:-.03em;background:linear-gradient(160deg,#fff,#9C8FFA);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent">120+</div><p style="font-size:13px;color:var(--dim);margin-top:8px">people building the rails</p></div>
-        <div class="plat-card" style="background:var(--bg)"><div class="num" style="font-size:38px;font-weight:500;letter-spacing:-.03em;background:linear-gradient(160deg,#fff,#9C8FFA);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent">2024</div><p style="font-size:13px;color:var(--dim);margin-top:8px">founded in Lagos</p></div>
-        <div class="plat-card" style="background:var(--bg)"><div class="num" style="font-size:38px;font-weight:500;letter-spacing:-.03em;background:linear-gradient(160deg,#fff,#9C8FFA);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent">Series A</div><p style="font-size:13px;color:var(--dim);margin-top:8px">backed by leading African VCs</p></div>
+      <div class="mission-stats reveal d2">
+        <div class="plat-card" style="background:var(--bg)"><div class="num" style="font-size:38px;font-weight:500;letter-spacing:0;background:linear-gradient(160deg,#fff,#9C8FFA);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent">3</div><p style="font-size:13px;color:var(--dim);margin-top:8px">cities — Lagos, Abuja, Port Harcourt</p></div>
+        <div class="plat-card" style="background:var(--bg)"><div class="num" style="font-size:38px;font-weight:500;letter-spacing:0;background:linear-gradient(160deg,#fff,#9C8FFA);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent">120+</div><p style="font-size:13px;color:var(--dim);margin-top:8px">people building the rails</p></div>
+        <div class="plat-card" style="background:var(--bg)"><div class="num" style="font-size:38px;font-weight:500;letter-spacing:0;background:linear-gradient(160deg,#fff,#9C8FFA);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent">2024</div><p style="font-size:13px;color:var(--dim);margin-top:8px">founded in Lagos</p></div>
+        <div class="plat-card" style="background:var(--bg)"><div class="num" style="font-size:38px;font-weight:500;letter-spacing:0;background:linear-gradient(160deg,#fff,#9C8FFA);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent">Series A</div><p style="font-size:13px;color:var(--dim);margin-top:8px">backed by leading African VCs</p></div>
       </div>
     </div>
   </div>
@@ -774,7 +807,7 @@ if(hub&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
 })();
 // Subtle scroll parallax on product mockups
 const visuals=[...document.querySelectorAll('.visual')];
-if(visuals.length&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+if(visuals.length&&window.innerWidth>700&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
   let ticking=false;
   const par=()=>{
     const vh=window.innerHeight;
